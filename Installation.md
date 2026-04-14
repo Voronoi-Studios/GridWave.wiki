@@ -15,7 +15,7 @@ GridWave ships as a Hytale plugin JAR. Setup has two parts: the core plugin and 
 
 > **Note:** Node modding is not yet officially supported by Hytale. This requires manually replacing files.
 
-1. Copy the contents of [`[HytaleGenerator Java](https://github.com/Voronoi-Studios/GridWave/tree/main/src/main/resources/Client/NodeEditor/Workspaces/HytaleGenerator%20Java)`](https://github.com/Voronoi-Studios/GridWave/tree/main/src/main/resources/Client/NodeEditor/Workspaces/HytaleGenerator%20Java) from this repo into the corresponding folder on your machine:
+1. Copy the contents of [`HytaleGenerator Java`](https://github.com/Voronoi-Studios/GridWave/tree/main/src/main/resources/Client/NodeEditor/Workspaces/HytaleGenerator%20Java) from this repo into the corresponding folder on your machine:
 
 ```
 %Appdata%\Hytale\install\release\package\game\latest\Client\NodeEditor\Workspaces\HytaleGenerator Java
