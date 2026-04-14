@@ -1,5 +1,3 @@
-# Installation
-
 GridWave ships as a Hytale plugin JAR. Setup has two parts: the core plugin and the optional Node Editor workspace.
 
 ---
