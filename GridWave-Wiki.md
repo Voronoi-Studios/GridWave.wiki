@@ -1,5 +1,3 @@
-# GridWave Wiki
-
 **GridWave** is a Hytale plugin that integrates [Wave Function Collapse (WFC)](https://github.com/mxgmn/WaveFunctionCollapse) into the World Generation V2 Node Editor. It enables structured, constraint-based procedural generation for dungeons, mazes, cities, towns, castles, and more.
 
 ---
