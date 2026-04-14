@@ -7,12 +7,12 @@
 ## Pages
 
 - [Overview](Overview)
-- [Installation](https://github.com/Voronoi-Studios/GridWave/wiki/Installation)](Installation)
-- [How It Works](https://github.com/Voronoi-Studios/GridWave/wiki/How-It-Works)](How-It-Works)
-- [Tile Types](https://github.com/Voronoi-Studios/GridWave/wiki/Tile-Types)](Tile-Types)
-- [Node Editor](https://github.com/Voronoi-Studios/GridWave/wiki/Node-Editor)](Node-Editor)
-- [Roadmap](https://github.com/Voronoi-Studios/GridWave/wiki/Roadmap)](Roadmap)
-- [Contributing](https://github.com/Voronoi-Studios/GridWave/wiki/ontributing)](Contributing)
+- [Installation](Installation)
+- [How It Works](How-It-Works)
+- [Tile Types](Tile-Types)
+- [Node Editor](Node-Editor)
+- [Roadmap](Roadmap)
+- [Contributing](Contributing)
 
 ---
 
